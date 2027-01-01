@@ -68,3 +68,7 @@ App-shell cache generations are immutable and isolated by the exact service-work
 The worker-first runtime executes the cooperative optimiser on the main thread only as a fallback. A restrictive same-origin content-security policy keeps scripts, styles, workers, fonts and network requests inside the app. Generation happens in Node during the build, not through browser eval or dynamic Function construction. Each distinct font payload is stored once, and committed text files use LF so builds remain reproducible across platforms.
 
 URL state is updated immediately while local storage is coalesced during typing and flushed when the page hides, so rapid reloads retain the latest input. Shared links carry all calculation settings, including optional per-denomination inventory, the terminal unload preference (`l=1` means leave loaded) and retained starting inventory (`a=`). Workout progress and previous warm-up target are local preferences rather than recipient state.
+
+## Licence
+
+Plate Loader is licensed under the [GNU Affero General Public License v3.0](LICENSE). The fonts in `fonts/` are not: Bebas Neue, Inter and JetBrains Mono are under the SIL Open Font License 1.1, whose texts are in [licences](licences).

@@ -2,6 +2,7 @@
   "name": "plateloader",
   "version": "1.7.3",
   "private": true,
+  "license": "AGPL-3.0-only",
   "description": "Optimal plate arrangements for deadlift sets.",
   "scripts": {
     "build": "node scripts/build-site.js",
